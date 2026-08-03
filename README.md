@@ -2,6 +2,11 @@
 
 A data analytics solution that evaluates global airport infrastructure, connectivity, and regional accessibility by integrating aviation, economic, and demographic datasets into an interactive business intelligence dashboard.
 
+
+![Client Profitability Dashboard](https://github.com/CharuDataAnalyst/Global-Airport-Infrastructure-Equity-Dashboard/blob/main/overview.png)
+
+
+
 ---
 
 ## Why This Project?
